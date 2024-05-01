@@ -1,1 +1,1 @@
-# CurseForge
+# Installation avec CurseForge
