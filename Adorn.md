@@ -13,5 +13,23 @@ Ajoute pleins d'élément de décoration!! Vous pourrez retrouver:
 
 ### Meuble (disponible en 10 coloris) :
 
-<img src="https://github.com/kikipunk/BeeLaBay/assets/7613740/d89a3d63-e591-469e-8f21-cfc9c764d032" width="300" height="132">
-<img src="https://github.com/kikipunk/BeeLaBay/assets/7613740/c17a4c5b-9393-4fc7-9774-da2ea95404d2" width="300" height="132">
+Le Drawer permet de stocker 15 items
+
+Le Kitchen Cupboard permet de stocker 15 items
+
+Le Kitchen Sink est une source infinie d'eau
+
+La Table ce connect automatiquement aux autres adjacente
+
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn1.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn2.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn3.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn4.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn5.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn6.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn7.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn8.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn9.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn10.png" width="300" height="132">
+
+### S (disponible en 10 coloris) :
