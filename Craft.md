@@ -1,4 +1,27 @@
-# Adorn
+# Waystone
+Ajoute des sortes de stele de teleportation.
+
+Vous pouvez en trouver dans la nature et dans certain village de manière aléatoire. Ou vous pouvez aussi en crafter par vous-même
+
+## Usage:
+Pour pouvoir vous teleporter a une waystone vous dever d'abord l'avoir decouverte (clique droit). Elle apparaitra desormes dans la liste des waystone que vous pouvez acceder
+
+Lorsque vous poser une waystone que vous avez crafter, vous devrez inscrire son nom et il vous sera aussi possible de la rendre global (elle sera disponible pour tout le monde sans même qu'ils doivent interagir avec).
+
+La teleportation est payante (Niveau d'XP) et depend de la distance.
+
+
+## Craft:
+
+### Les 6 Waystone :
+
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone1.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone2.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone3.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone4.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone5.png" width="300" height="132">
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/waystone6.png" width="300" height="132">
+
 
 
 
@@ -41,3 +64,11 @@ Echape -> Mods -> Reinforced Core -> Configure <img src="https://github.com/kiki
 
 <img src="https://github.com/kikipunk/BeeLaBay/assets/7613740/6db24f63-2628-4bb9-927b-bd25e684c121" width="300" height="132">
 <img src="https://github.com/kikipunk/BeeLaBay/assets/7613740/1696ee8c-0b7a-441a-94da-82844d666303" width="300" height="132">
+
+***
+
+# Adorn
+
+
+
+
