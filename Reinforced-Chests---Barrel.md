@@ -1,11 +1,11 @@
 # Reinforced Chests / Barrel
-Ajoute 4 nouveaux Chest 4 nouveaux Barrel
+Ajoutez 4 nouveaux Chests et 4 nouveaux Barrels.
 
-Vous pouvez changer le style de l'interface des coffre:
+Vous pouvez changer le style de l'interface des coffres :
 Echape -> Mods -> Reinforced Core -> Configure <img src="https://github.com/kikipunk/BeeLaBay/assets/7613740/61519f05-88e9-425e-aa6f-c0632292af39" width="25" height="25">
 
-* Mode "Single" pas de scroll.
-* Mode "Scroll" ajoute un scroll et vous pouvez choisir le nombre de ligne à afficher.
+* Mode "Single" : pas de défilement.
+* Mode "Scroll" : ajoute un défilement et vous pouvez choisir le nombre de lignes à afficher.
 
 
 ## Craft (tous les craft sont disponible InGame dans la table de craft):
