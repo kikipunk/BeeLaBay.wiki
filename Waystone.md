@@ -1,17 +1,17 @@
 # Waystone
-Ajoute des sortes de stele de teleportation.
+Ajoutez des sortes de stèles de téléportation.
 
-Vous pouvez en trouver dans la nature et dans certain village de manière aléatoire. Ou vous pouvez aussi en crafter par vous-même
+Vous pouvez en trouver dans la nature et dans certains villages de manière aléatoire. Ou vous pouvez aussi les fabriquer vous-même.
 
 ## Usage:
-Pour pouvoir vous teleporter a une waystone vous dever d'abord l'avoir decouverte (clique droit). Elle apparaitra desormes dans la liste des waystone que vous pouvez acceder
+Pour pouvoir vous téléporter à une waystone, vous devez d'abord l'avoir découverte (clic droit). Elle apparaîtra désormais dans la liste des waystones auxquelles vous pouvez accéder.
 
-Lorsque vous poser une waystone que vous avez crafter, vous devrez inscrire son nom et il vous sera aussi possible de la rendre global (elle sera disponible pour tout le monde sans même qu'ils doivent interagir avec).
+Lorsque vous placez une waystone que vous avez fabriquée, vous devrez inscrire son nom et il vous sera aussi possible de la rendre globale (elle sera disponible pour tout le monde sans même qu'ils aient à interagir avec).
 
-La teleportation est payante (Niveau d'XP) et depend de la distance.
+La téléportation est payante (en niveaux d'XP) et dépend de la distance.
 
 
-## Craft (tous les craft sont disponible InGame dans la table de craft):
+## Craft (tous les crafts sont disponibles InGame dans la table de craft) :
 
 ### Les 6 Waystone :
 
