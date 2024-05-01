@@ -11,7 +11,7 @@ Lorsque vous poser une waystone que vous avez crafter, vous devrez inscrire son 
 La teleportation est payante (Niveau d'XP) et depend de la distance.
 
 
-## Craft:
+## Craft (tous les craft sont disponible InGame dans la table de craft):
 
 ### Les 6 Waystone :
 
@@ -37,7 +37,7 @@ Echape -> Mods -> Reinforced Core -> Configure <img src="https://github.com/kiki
 * Mode "Scroll" ajoute un scroll et vous pouvez choisir le nombre de ligne à afficher.
 
 
-## Craft:
+## Craft (tous les craft sont disponible InGame dans la table de craft):
 
 ### Copper Chest/Barrel (45 Slots) :
 
