@@ -32,4 +32,13 @@ La Table ce connect automatiquement aux autres adjacente
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn9.png" width="300" height="132">
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn10.png" width="300" height="132">
 
-### S (disponible en 10 coloris) :
+### Sofa (disponible en 16 coloris) :
+Ce connect automatiquement aux autres adjacent
+
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn11.png" width="300" height="132">
+
+### Lamp (disponible en 16 coloris) :
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn12.png" width="300" height="132">
+
+### Lantern (disponible en 17 coloris) :
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/adorn13.png" width="300" height="132">
