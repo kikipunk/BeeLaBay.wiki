@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki
 
-* [Pour connainaitre les diferent craft ajouter au serveur cliquer ici](https://github.com/kikipunk/BeeLaBay/wiki/Craft)
+* [Pour connainaitre les ajout de block au serveur cliquer ici](https://github.com/kikipunk/BeeLaBay/wiki/Craft)
 
 ***
 
