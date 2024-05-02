@@ -13,7 +13,7 @@ Le launcher était très bien à l'époque, mais je ne le conseille plus mainten
 * Recherchez "BeelaBay".
 * Appuyez sur "Install" pour le bon modpack dans la liste.
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/modrinth1.png"> 
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/curse1.png"> 
 
 ***
 
@@ -21,4 +21,4 @@ Il ne vous reste plus qu'à retourner dans "My Modpacks" et cliquer sur "Play".
 
 ⚠️ Si vous ne l'avez pas fait précédemment, il vous demandera de vous connecter à votre compte Minecraft. ⚠️
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/modrinth2.png"> 
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/curse2.png"> 
