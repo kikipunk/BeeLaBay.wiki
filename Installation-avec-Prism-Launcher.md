@@ -6,7 +6,7 @@ Prism Launcher est un launcher Minecraft tiers, totalement open source ([https:/
 
 Cliquez sur "Add Instance"
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism1.png"> 
+   <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism1.png"> 
 
 ***
 
@@ -16,7 +16,7 @@ Cliquez sur "Add Instance"
 * Sélectionnez le bon dans la liste.
 * Appuyez sur "OK".
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism2.png"> 
+   <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism2.png"> 
 
 ***
 
@@ -24,4 +24,4 @@ Il ne vous reste plus qu'à sélectionner l'instance que vous venez de créer et
 
 ⚠️ Si vous ne l'avez pas fait précédemment, il vous demandera de vous connecter à votre compte Minecraft. ⚠️
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism3.png"> 
+   <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism3.png"> 
