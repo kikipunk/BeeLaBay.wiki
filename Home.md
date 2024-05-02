@@ -1,5 +1,7 @@
 # Bienvenue sur le wiki
 
+![image](https://github.com/kikipunk/BeeLaBay/assets/7613740/369fb637-4c73-4f94-b51d-102be05df5eb)
+
 ### Ajout: 
 * [Waystone](https://github.com/kikipunk/BeeLaBay/wiki/Waystone)
 * [Reinforced Chests/Barrel](https://github.com/kikipunk/BeeLaBay/wiki/Reinforced-Chests---Barrel)
