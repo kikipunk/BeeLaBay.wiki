@@ -1,7 +1,7 @@
 # Installation de Mods, Resourcepacks et shaderpacks
 
-* Selectionner votre instance
-* clique droit "Edit"
+* Sélectionnez votre instance.
+* Cliquez droit et choisissez "Edit".
 
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism4.png"> 
 
@@ -9,8 +9,8 @@
 ***
 
 
-* A gauche choisissez "Mods", "Resourcepacks" ou "shaderpacks" (dans notre exemple shaderpacks)
-* Cliquer sur "Download shaders"
+* À gauche, choisissez "Mods", "Resource Packs" ou "Shader Packs" (dans notre exemple, "Shader Packs").
+* Cliquez sur "Download Shaders".
 
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism5.png"> 
 
@@ -18,13 +18,13 @@
 ***
 
 
-* Selectionner le site de reference (Modrinth ou Curseforge)
-* Rechercher vore shader
-* Cliquer sur "Select shader pack for download"
-* finnisser par "Review and confirm" (faitre Ok sur la fenetre qui s'ouvre)
+* Sélectionnez le site de référence (Modrinth ou CurseForge).
+* Recherchez votre shader.
+* Cliquez sur "Select Shader Pack for Download".
+* Terminez par "Review and Confirm" (faites OK sur la fenêtre qui s'ouvre).
 
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism6.png"> 
 
 ***
 
-Vous pouvez maintenent profiter de vos Mods, Resourcepacks et/ou shaderpacks
+Vous pouvez maintenant profiter de vos mods, resource packs et/ou shader packs.
