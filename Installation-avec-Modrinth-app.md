@@ -14,7 +14,7 @@ Modrinth est a la base un site de partage de mods, plugins, datapacks, ressource
 
 ***
 
-Il ne vous reste plus qu'à retournee a l'aceuille et cliquer sur "▷".
+Il ne vous reste plus qu'à retourner à l'accueil et cliquer sur "▷".
 
 ⚠️ Si vous ne l'avez pas fait précédemment, il vous demandera de vous connecter à votre compte Minecraft. ⚠️
 
