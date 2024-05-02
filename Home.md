@@ -1,5 +1,7 @@
 # Bienvenue sur le wiki
 
+![image](https://github.com/kikipunk/BeeLaBay/assets/7613740/5026849d-f494-4dc7-83b5-a9b0e7934163)
+
 * [Pour connainaitre les ajout de block au serveur cliquer ici](https://github.com/kikipunk/BeeLaBay/wiki/Nouveaut%C3%A9)
 
 ***
