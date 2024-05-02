@@ -12,7 +12,7 @@ Cliquez sur "Add Instance"
 
 * Choisissez le nom et le groupe (non obligatoire).
 * À droite, choisissez "Modrinth".
-* Recherchez "BeelaBay" (pas d'espace).
+* Recherchez "BeeLaBay" (pas d'espace).
 * Sélectionnez le bon dans la liste.
 * Appuyez sur "OK".
 
