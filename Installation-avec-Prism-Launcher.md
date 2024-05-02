@@ -1,7 +1,7 @@
 # Installation avec Prism Launcher
 Prism Launcher est un launcher Minecraft tiers, totalement open source ([https://prismlauncher.org/](https://prismlauncher.org/))
 
-Je conseille fortement ce launcher car il vous permet d'ajouter facilement des mods, des resourcespacks et des shaderpacks en 3 clics.
+Je conseille fortement ce launcher car il vous permet d'ajouter facilement des mods, des resourcepacks et des shaderpacks en 3 clics.
 
 
 ## Instalation
