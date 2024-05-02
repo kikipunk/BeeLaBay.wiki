@@ -22,4 +22,6 @@ Cliquer sur "Add Instance"
 
 Il ne vous reste plus qu'a selectionner l'instance que vous vennez de cree et cliquer sur "Launch"
 
+⚠️ Si vous ne l'avez pas fait precedament il vous demandera de vous connecter a votre compte minecraft. ⚠️ 
+
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism3.png"> 
