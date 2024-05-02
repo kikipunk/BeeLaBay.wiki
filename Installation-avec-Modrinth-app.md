@@ -5,24 +5,17 @@ Modrinth est a la base un site de partage de mods, plugins, datapacks, ressource
 
 ## Instalation
 
-Cliquez sur "Add Instance"
+* Cliquez sur la loupe.
+* Choisissez Modpacks.
+* Recherchez "BeelaBay".
+* Appuyez sur "Install" sur le bon dans la liste.
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism1.png"> 
-
-***
-
-* Choisissez le nom et le groupe (non obligatoire).
-* À droite, choisissez "Modrinth".
-* Recherchez "BeelaBay" (pas d'espace).
-* Sélectionnez le bon dans la liste.
-* Appuyez sur "OK".
-
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism2.png"> 
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/modrinth1.png"> 
 
 ***
 
-Il ne vous reste plus qu'à sélectionner l'instance que vous venez de créer et cliquer sur "Launch".
+Il ne vous reste plus qu'à retournee a l'aceuille et cliquer sur "▷".
 
 ⚠️ Si vous ne l'avez pas fait précédemment, il vous demandera de vous connecter à votre compte Minecraft. ⚠️
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism3.png"> 
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/modrinth2.png"> 
