@@ -23,7 +23,7 @@
 * Cliquer sur "Select shader pack for download"
 * finnisser par "Review and confirm" (faitre Ok sur la fenetre qui s'ouvre)
 
-<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism5.png"> 
+<img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/prism6.png"> 
 
 ***
 
