@@ -11,7 +11,7 @@ Le launcher était très bien à l'époque, mais je ne le conseille plus mainten
 * Choisissez "Minecraft"
 * Cliquez sur "Browse".
 * Recherchez "BeelaBay".
-* Appuyez sur "Install" pour le bon modpack dans la liste.
+* Appuyez sur "Install" sur le bon modpack dans la liste.
 
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/curse1.png"> 
 
