@@ -8,7 +8,7 @@ Modrinth est a la base un site de partage de mods, plugins, datapacks, ressource
 * Cliquez sur la loupe.
 * Choisissez "Modpacks".
 * Recherchez "BeelaBay".
-* Appuyez sur "Install" pour le bon modpack dans la liste.
+* Appuyez sur "Install" sur le bon modpack dans la liste.
 
 <img src="https://github.com/kikipunk/BeeLaBay/blob/main/img/modrinth1.png"> 
 
