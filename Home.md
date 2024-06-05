@@ -2,6 +2,10 @@
 
 ![image](https://github.com/kikipunk/BeeLaBay/assets/7613740/369fb637-4c73-4f94-b51d-102be05df5eb)
 
+### L'adresse du serveur est: mapmaking.fr:24002
+
+### Le serveur sera sous whitelist, voir le channel discord associer
+
 ### Ajout: 
 * [Waystone](https://github.com/kikipunk/BeeLaBay/wiki/Waystone)
 * [Reinforced Chests/Barrel](https://github.com/kikipunk/BeeLaBay/wiki/Reinforced-Chests---Barrel)
