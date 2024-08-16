@@ -1,10 +1,6 @@
 # Installation avec CurseForge
 CurseForge est un launcher Minecraft tiers appartenant à Twitch / Amazon. ([https://www.curseforge.com/download/app](https://www.curseforge.com/download/app))
 
-À l'origine, CurseForge est un site de partage de mods pour beaucoups de jeu.
-
-Le launcher était très bien à l'époque, mais je ne le conseille plus maintenant.
-
 
 ## Instalation
 
