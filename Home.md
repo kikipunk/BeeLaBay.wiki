@@ -2,7 +2,7 @@
 
 ![image](https://github.com/kikipunk/BeeLaBay/assets/7613740/369fb637-4c73-4f94-b51d-102be05df5eb)
 
-### L'adresse du serveur est: mapmaking.fr:24002
+### L'adresse du serveur est : play.mapmaking.fr:24002
 
 ### Le serveur sera sous whitelist, voir le channel discord associer
 
